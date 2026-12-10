@@ -265,8 +265,6 @@ mixxx_toolkit.sh            macOS launcher (basic + advanced menu)
 mixxx_toolkit_linux.sh      Linux launcher
 mixxx_toolkit_windows.ps1   Windows launcher
 mixxx_core.py               shared advanced engine
-archive/                    older/obsolete scripts kept for reference
-notes-AI-...                personal repair notes / SQL snippets
 ```
 
 ---
