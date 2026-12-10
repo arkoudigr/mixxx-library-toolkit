@@ -1,0 +1,21 @@
+# Large / generated artifacts — never commit these
+mixxxbackup
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+mixxxdb_backup_*.sqlite
+mixxx_health_*.csv
+mixxx_sync_playlists_*.csv
+mixxx_import_package_*.csv
+mixxx_duplicates_*.csv
+mixxx_playlists*.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Python cache
+__pycache__/
+*.pyc
