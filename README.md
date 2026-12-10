@@ -1,5 +1,9 @@
 # Mixxx Library Toolkit
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Platforms](https://img.shields.io/badge/platforms-macOS%20%7C%20Linux%20%7C%20Windows-blue)](#)
+[![Python 3.7+](https://img.shields.io/badge/python-3.7%2B-blue)](mixxx_core.py)
+
 > ## ⚠️ NOTICE!!!
 > Even though the tools create a backup of `mixxxdb.sqlite`, **always make your own backup before
 > using any tool** (there is a "Quick Backup" option just for this). The bundled backups do not
@@ -278,6 +282,14 @@ mixxx_core.py               shared advanced engine
 - **Duplicate copies** (e.g. an old `/Volumes/Macintosh HD/...` entry and a current `/Users/...`
   entry) are reported by option 10; merging is intentionally manual to protect playlists/cues.
 - **VACUUM** shrinks the DB after deletions; SQLite doesn't return freed space automatically.
+
+---
+
+## 📄 License
+
+Released under the [MIT License](LICENSE) — free to use, modify, and share.
+
+Copyright (c) 2026 arkoudigr.
 
 ---
 
