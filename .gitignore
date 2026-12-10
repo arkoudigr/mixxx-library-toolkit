@@ -13,6 +13,8 @@ mixxx_playlists*.json
 # Local-only / private material — not published to GitHub
 archive/
 notes-AI-*
+SESSION-HANDOFF.md
+SESSION-HANDOFF.*.md
 
 # OS / editor noise
 .DS_Store
